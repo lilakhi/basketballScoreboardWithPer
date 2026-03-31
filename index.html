@@ -1,0 +1,44 @@
+<html>
+    <head>
+        <link rel="stylesheet" href="index.css">
+    </head>
+    <body>
+        <div class="container">
+            <div class="home-section">
+            
+            <div class="home-title">
+                <h3 id="guest-title-text">HOME</h3>
+            </div>
+            
+            <div class="home-score-container">
+                <span id="home-score-text">0</span>
+            </div>
+            
+            <div class="home-score-buttons">
+                <button class="button" onClick="plusOneHome()">+1</button>
+                <button class="button" id="middle" onClick="plusTwoHome()">+2</button>
+                <button class="button" onClick="plusThreeHome()">+3</button>
+            </div>
+            
+            </div>
+ 
+            
+            <div class="guest-section">
+            
+            <div class="guest-title">
+                <h3 id="guest-title-text">GUEST</h3>
+            </div>
+            <div class="guest-score-container">
+                <span id="guest-score-text">0</span>
+            </div>
+            <div class="guest-score-buttons">
+                <button class="button" onClick="plusOneGuest()">+1</button>
+                <button class="button" id="middle" onClick="plusTwoGuest()">+2</button>
+                <button class="button" onClick="plusThreeGuest()">+3</button>
+            </div>
+            
+            </div>
+        </div>
+        <script src="index.js"></script>
+    </body>
+</html>
